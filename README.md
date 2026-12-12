@@ -55,7 +55,6 @@ The schedules in `vercel.json` start in production on deploy: `daily-plan` at 09
 
 ## Not verified yet
 
-* The Shapes and Pieces store URL isn't set yet, so that brand is skipped until `SHAPESANDPIECES_STORE_URL` is set.
 
 * Higgsfield's API was written from its quickstart only (submit + status URL). The image path is a guess and the video path is empty until we pick a model.
 * Model IDs (`FAL_*_MODEL`, `RUNWAY_*_MODEL`) are current defaults; change them in env vars without a redeploy of code.

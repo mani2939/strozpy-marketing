@@ -24,7 +24,7 @@ export const BRANDS: BrandSettings[] = [
     envPrefix: "SHAPESANDPIECES",
     name: "Shapes and Pieces",
     category: "jewellery",
-    storeUrl: "", // TODO: set the store URL (or SHAPESANDPIECES_STORE_URL)
+    storeUrl: "https://www.shapesandpieces.com",
     voice: "Elegant, modern and a little playful. Celebrates personal style and gifting. Short sentences.",
     hashtags: ["#shapesandpieces", "#jewellery", "#jewelry"],
     imageDirection:
