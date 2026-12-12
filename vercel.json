@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "schedules": {
+    "daily-plan": {
+      "schedule": "0 9 * * *",
+      "timezone": "Europe/London",
+      "path": "/api/run/daily",
+      "requestMethod": "GET"
+    },
+    "poll-jobs": {
+      "schedule": "*/15 * * * *",
+      "path": "/api/run/poll",
+      "requestMethod": "GET"
+    }
+  }
+}
